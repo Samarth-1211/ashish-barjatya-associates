@@ -50,6 +50,7 @@ export default function EstatePage({ estate: s }) {
             </div>
             <div className="est-cta">
               <a className="btn btn-primary" href={wa(s.waPlot)} target="_blank" rel="noopener">Enquire now <span className="btn-arrow"><ArrowIcon /></span></a>
+              {s.inventory && <a className="btn btn-wa" href={s.inventory.href}>{s.inventory.label}</a>}
               <a className="btn btn-wa" href={`tel:+${PHONE_RAW}`}><PhoneIcon />Call {PHONE}</a>
             </div>
           </div>
@@ -128,6 +129,7 @@ export default function EstatePage({ estate: s }) {
               ))}
             </div>
             {s.specs && <div className="est-specs"><h3>Specifications</h3><ul>{s.specs.map(([k, v]) => <li key={k}><small>{k}</small><span>{v}</span></li>)}</ul></div>}
+            {s.inventory && <div className="est-cta" style={{ marginTop: 28 }}><a className="btn btn-primary" href={s.inventory.href}>{s.inventory.label} <span className="btn-arrow"><ArrowIcon /></span></a></div>}
           </div>
         </section>
       )}
