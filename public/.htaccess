@@ -1,0 +1,11 @@
+# Single-page app routing for Hostinger (Apache/LiteSpeed).
+# Real files and folders (images, /omaxe/, etc.) are served as-is;
+# every other path (e.g. /projects/omaxe-city-center) loads the React app.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
