@@ -244,8 +244,8 @@ export const ESTATES = [
     siteOffice: 'Shop No. 1, Omaxe City 1, Mayakhedi, Indore',
     website: 'https://www.omaxe.com',
     waPlot: 'I’m interested in Omaxe City Centre (Mayakhedi). Could you share current prices for shops and flats and suggest a site visit?',
-    // Standalone sales page (public/omaxe/) with live flat availability, cost sheet and payment plan.
-    inventory: { href: '/omaxe/', label: 'View available flats & prices' },
+    // External sales page with live flat availability, cost sheet and payment plan.
+    inventory: { href: 'https://omaxe-city-centre-ashish.gentlebeech15.chatgpt.site/', label: 'View available flats & prices' },
   },
   {
     id: 'omaxe-ujjain', slug: 'omaxe-ujjain', name: 'Omaxe Ujjain', dev: 'Omaxe',
