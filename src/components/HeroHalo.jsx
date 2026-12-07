@@ -9,8 +9,11 @@ const LINKS = [
   ['Projects', '#projects'],
   ['Location', '#location'],
   ['About us', '#founders'],
+  ['Villas', 'https://indore-villa-album.gentlebeech15.chatgpt.site'],
   ['Contact', '#contact'],
 ]
+
+const ext = (h) => (h.startsWith('#') ? {} : { target: '_blank', rel: 'noopener' })
 
 // Design-space size of the desktop stage (seal + connectors + partner cards + caption), shown on the right of the hero. It is scaled to fit its column.
 const DESKTOP = { w: 600, h: 490 }
@@ -203,7 +206,7 @@ export default function HeroHalo() {
     else window.dispatchEvent(new CustomEvent('goto-project', { detail: { dev: p.dev, id: p.id } }))
   }
 
-  const go = (e, id) => { e.preventDefault(); setMenu(false); scrollToId(id) }
+  const go = (e, id) => { if (!id.startsWith('#')) return setMenu(false); e.preventDefault(); setMenu(false); scrollToId(id) }
   const toggle = (dev) => setOpenDev(openDev === dev ? null : dev)
 
   return (
@@ -223,7 +226,7 @@ export default function HeroHalo() {
             <span><b>Ashish Barjatya</b><small>Associates · Indore</small></span>
           </a>
           <nav className={s.nav} aria-label="Primary">
-            {LINKS.map(([t, h]) => <a key={h} href={h} onClick={(e) => go(e, h)}>{t}</a>)}
+            {LINKS.map(([t, h]) => <a key={h} href={h} {...ext(h)} onClick={(e) => go(e, h)}>{t}</a>)}
           </nav>
           <div className={s.headRight}>
             <a className={s.visit} href={wa('Hello, I would like to book a site visit in Indore.')} target="_blank" rel="noopener">Book a site visit</a>
@@ -233,7 +236,7 @@ export default function HeroHalo() {
           </div>
           {menu && (
             <div className={s.menu} id="hh-menu">
-              {LINKS.map(([t, h]) => <a key={h} href={h} onClick={(e) => go(e, h)}>{t}</a>)}
+              {LINKS.map(([t, h]) => <a key={h} href={h} {...ext(h)} onClick={(e) => go(e, h)}>{t}</a>)}
               <a href={`tel:+${PHONE_RAW}`}>{PHONE}</a>
             </div>
           )}

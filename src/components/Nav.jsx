@@ -8,8 +8,10 @@ const LINKS = [
   ['Projects', '#projects'],
   ['Location', '#location'],
   ['About us', '#founders'],
+  ['Villas', 'https://indore-villa-album.gentlebeech15.chatgpt.site'],
   ['Contact', '#contact'],
 ]
+const ext = (h) => (h.startsWith('#') ? {} : { target: '_blank', rel: 'noopener' })
 const EASE = [0.76, 0, 0.24, 1]
 
 export default function Nav() {
@@ -29,7 +31,7 @@ export default function Nav() {
     return () => window.removeEventListener('keydown', onKey)
   }, [open])
 
-  const go = (e, id) => { e.preventDefault(); setOpen(false); setTimeout(() => scrollToId(id), open ? 450 : 0) }
+  const go = (e, id) => { if (!id.startsWith('#')) return setOpen(false); e.preventDefault(); setOpen(false); setTimeout(() => scrollToId(id), open ? 450 : 0) }
 
   return (
     <>
@@ -40,7 +42,7 @@ export default function Nav() {
             <span><span className="brand-name">Ashish Barjatya</span><span className="brand-sub">Associates · Indore</span></span>
           </a>
           <nav className="nav-links" aria-label="Primary">
-            {LINKS.map(([t, h]) => <a key={h} href={h} onClick={(e) => go(e, h)}>{t}</a>)}
+            {LINKS.map(([t, h]) => <a key={h} href={h} {...ext(h)} onClick={(e) => go(e, h)}>{t}</a>)}
           </nav>
           <div className="nav-right">
             <a className="nav-phone" href={`tel:+${PHONE_RAW}`}><PhoneIcon />{PHONE}</a>
@@ -56,7 +58,7 @@ export default function Nav() {
               <ul>
                 {LINKS.map(([t, h], i) => (
                   <li key={h}>
-                    <motion.a href={h} onClick={(e) => go(e, h)} initial={{ y: '100%', opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: '-40%', opacity: 0 }} transition={{ duration: .7, ease: [0.22, 1, 0.36, 1], delay: .15 + i * .06 }}>
+                    <motion.a href={h} {...ext(h)} onClick={(e) => go(e, h)} initial={{ y: '100%', opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: '-40%', opacity: 0 }} transition={{ duration: .7, ease: [0.22, 1, 0.36, 1], delay: .15 + i * .06 }}>
                       <small>0{i + 1}</small>{t}
                     </motion.a>
                   </li>
