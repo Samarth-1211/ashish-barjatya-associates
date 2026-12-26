@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>श्री माता | सचित्र ग्रंथ और भजन</title>
+<meta name="description" content="माँ ललिता के नाम और स्तोत्र चित्रों व सरल हिंदी अर्थ के साथ पढ़ें। गुरु-वंदना और आशीष बड़जात्या के भजन एक ही स्थान पर।">
+<meta name="theme-color" content="#fff8e9">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="fonts/eczar.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="shri.css?v=4">
+</head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="shareIcon" viewBox="0 0 24 24"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8 10.5 7-4m-7 7 7 4"/></symbol>
+<symbol id="bookIcon" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M3 16v4h18v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+<symbol id="videoIcon" viewBox="0 0 24 24"><rect width="22" height="16" x="1" y="4" rx="5" fill="currentColor" stroke="none"/><path d="m10 8 6 4-6 4Z" fill="var(--play,#861b33)" stroke="none"/></symbol>
+</svg>
+<header><div class="bar">
+<a href="#" class="brand"><img src="mark.svg" alt="">श्री माता</a>
+<nav aria-label="मुख्य मेनू"><a href="#granth">ग्रंथ संग्रह</a><a href="#guru">गुरु-वंदना</a><a href="#bhajan">भजन</a></nav>
+<button id="share" class="solid" aria-label="श्री माता का लिंक साझा करें"><svg class="icon" aria-hidden="true"><use href="#shareIcon"/></svg><span>साझा करें</span></button>
+</div></header>
+<main>
+<section id="granth" aria-labelledby="collection">
+<div class="wrap">
+<div class="prayer">॥ श्रीमात्रे नमः ॥</div>
+<h1 id="collection">सचित्र ग्रंथ संग्रह</h1>
+<p class="lead">माँ के नाम और स्तोत्र, चित्रों और सरल हिंदी अर्थ के साथ</p>
+<div class="shelf" id="shelf"></div>
+</div>
+</section>
+<section id="guru" aria-labelledby="guruhead"><div class="inner">
+<div class="altar"><img src="maa.jpeg" alt="कमल पर विराजित माँ ललिता त्रिपुरसुंदरी" loading="lazy"><p>॥ श्रीमात्रे नमः ॥</p></div>
+<div class="guru"><h2 id="guruhead">गुरुचरणों में सादर प्रणाम</h2><div class="line" aria-hidden="true">✦</div><div class="gallery" id="gallery"></div>
+<p class="thanks">आप सभी की कृपा से माँ का नाम मेरे जीवन में बसा। इस संग्रह का हर पन्ना और हर भजन आपके चरणों में सादर समर्पित है। आपके स्नेह और मार्गदर्शन के लिए हृदय से आभारी हूँ।</p>
+<p class="sig">शरणागत — आशीष बड़जात्या, इंदौर</p></div>
+</div></section>
+<section id="bhajan" aria-labelledby="songs-title"><div class="wrap">
+<div class="prayer"><img src="mark.svg" width="40" alt="" loading="lazy"></div>
+<h2 id="songs-title">भजन संग्रह</h2>
+<div class="songs" id="songs"></div>
+<div class="more">
+<h3>भक्ति की झलकियाँ</h3>
+<div class="extras" id="extras"></div>
+</div>
+<div class="youtube">
+<a class="solid" href="https://www.youtube.com/playlist?list=PLfTBt7hclyEc" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#videoIcon"/></svg>भक्ति व भारत की पूरी प्लेलिस्ट</a>
+<a class="channel" href="https://www.youtube.com/channel/UCsWCryI0ESQOZnKRCOiCg0A" target="_blank" rel="noopener noreferrer">आशीष बड़जात्या का YouTube चैनल</a>
+</div></div></section>
+</main>
+<footer>॥ श्रीमात्रे नमः ॥</footer>
+<aside id="notice" role="status"></aside>
+<dialog id="reader" aria-labelledby="title">
+<div class="tools"><div><span id="title"></span><small id="zoom-hint" hidden>चित्र बड़ा देखने के लिए उस पर टैप करें</small></div><button onclick="reader.close()">बंद करें</button></div>
+<div class="page" id="page"></div>
+<form id="form" class="tools">
+<button type="button" id="prev">पिछला</button><input aria-label="पृष्ठ" type="number" required min="1" id="num"><span id="total"></span>
+<button>जाएँ</button><button type="button" id="next">अगला</button>
+</form></dialog>
+<dialog id="illustration" aria-label="चित्र का बड़ा रूप">
+<div class="tools"><button type="button" autofocus>पाठ पर लौटें</button></div>
+<div class="viewer"></div>
+</dialog>
+<script src="books.js?v=4"></script><script src="app.js?v=4"></script>
+</body></html>
