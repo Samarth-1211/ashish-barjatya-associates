@@ -118,7 +118,6 @@ function makeTourFrame(video, title) {
 }
 const featuredPlay = $('featured-play');
 featuredPlay.addEventListener('click', () => {
-  $('welcome-audio').pause();
   const frame = makeTourFrame(featuredPlay.dataset.video, $('featured-title').textContent);
   $('featured-screen').replaceChildren(frame);
   frame.focus();
@@ -127,7 +126,6 @@ const viewer = $('tour-viewer');
 document.addEventListener('click', event => {
   const button = event.target.closest('.tour-trigger');
   if (!button) return;
-  $('welcome-audio').pause();
   const {video} = button.closest('article').dataset;
   const title = button.querySelector('strong').textContent;
   $('featured-screen').replaceChildren(featuredPlay);
@@ -152,34 +150,3 @@ $('offer-motion').addEventListener('click', event => {
   button.title = label;
   button.textContent = paused ? '▶' : 'Ⅱ';
 });
-
-
-const welcomeAudio = $('welcome-audio');
-const welcomeButton = $('welcome-toggle');
-
-function updateWelcomeButton() {
-  const playing = !welcomeAudio.paused && !welcomeAudio.ended;
-  $('welcome-icon').textContent = playing ? '🔊' : '🔈';
-  const action = playing ? 'Pause audio' : welcomeAudio.ended ? 'Replay offer' : 'Hear the offer';
-  $('welcome-label').textContent = action;
-  welcomeButton.setAttribute('aria-label', action);
-}
-for (const event of ['playing', 'pause', 'ended']) {
-  welcomeAudio.addEventListener(event, updateWelcomeButton);
-}
-welcomeButton.addEventListener('click', () => {
-  if (!welcomeAudio.paused) {
-    welcomeAudio.pause();
-    return;
-  }
-  if ($('featured-screen').querySelector('iframe')) $('featured-screen').replaceChildren(featuredPlay);
-  welcomeAudio.play().catch(() => {
-    $('welcome-label').textContent = 'Hear the offer';
-    welcomeButton.setAttribute('aria-label', 'Hear the offer');
-  });
-});
-document.addEventListener('visibilitychange', () => {
-  if (document.hidden) welcomeAudio.pause();
-});
-window.addEventListener('pagehide', () => welcomeAudio.pause());
-if (!document.hidden) welcomeAudio.play().catch(updateWelcomeButton);
