@@ -66,7 +66,7 @@ function changeZoom(value,focusX,focusY){
   const fy=focusY??(view.scrollTop+view.clientHeight/2)/sheet.clientHeight;
   zoom=Math.max(0.35,Math.min(12,value));
   sheet.style.width=zoom*100+'%'; sheet.style.marginInline=zoom<1?'auto':'0';
-  if(zoom>1.2&&!detailLoaded){detailLoaded=true;el('layout').src='layout/detail.jpg';}
+  if(zoom>1.2&&!detailLoaded){detailLoaded=true;el('layout').src='layout/detail.webp';}
   view.scrollLeft=fx*sheet.clientWidth-view.clientWidth/2;
   view.scrollTop=fy*sheet.clientHeight-view.clientHeight/2;
   el('in').disabled=zoom>=12; el('out').disabled=zoom<=.35;position();
