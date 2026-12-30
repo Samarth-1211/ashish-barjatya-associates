@@ -1,16 +1,14 @@
 import { img } from '../data'
 import { VILLAS as v } from '../villas'
-import { navigate } from '../nav'
 import { ArrowIcon } from './Icons'
 
-// Home-page card for the Villas page, shown right after the Omaxe City Centre card.
+// Home-page card linking to the villa album (standalone page in public/villas/), shown right after the Omaxe City Centre card.
 export default function FeaturedVillas() {
-  const open = (ev) => { ev.preventDefault(); navigate(v.path) }
   return (
     <section className="sec" id="villas">
       <div className="wrap">
         <div className="sec-head"><span className="label">Villas</span><h2>{v.name}</h2></div>
-        <a className="feat" href={v.path} onClick={open} aria-label="View villas in Indore">
+        <a className="feat" href={v.path} aria-label="View villas in Indore">
           <div className="feat-img"><img src={img(v.hero)} alt="A modern two-storey villa lit up at dusk (illustrative)" loading="lazy" /></div>
           <div className="feat-body">
             <span className="feat-badge">{v.status}</span>

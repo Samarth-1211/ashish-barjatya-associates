@@ -1,0 +1,263 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#103934"><title>The Indore Villa Album · Ashish Barjatya Associates</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eeeae1;color:#153a34;font:16px system-ui,sans-serif}main{max-width:548px;margin:auto;background:#fffbef;min-height:100svh;box-shadow:0 0 35px #25372c22}nav{display:flex;justify-content:space-around;background:#103934;position:sticky;top:0;z-index:3}a{color:inherit}nav a,footer a{padding:13px 5px;color:white;text-decoration:none;font-size:14px;font-weight:600}article{position:relative}article>img{width:100%;display:block}.hot,.overlay{position:absolute}.hot:focus-visible{outline:3px solid #da7219}.overlay{background:#fffbef;text-align:center}.badge{background:#a43524;color:white;padding:.4em .85em;position:absolute;top:1%;right:3%;font-weight:bold}section,form{padding:22px}h1,h2{font-family:Georgia,serif;margin:.35em 0}h1{font-size:34px}h3{font-size:.83rem;color:#955c2c;margin:22px 0 6px}button,.button{border:0;background:#185346;color:white;padding:12px 18px;border-radius:4px;cursor:pointer;font:inherit;text-decoration:none;display:inline-block}.row{display:block;padding:12px 14px;background:#edf1e7;color:#123c34;margin:5px 0;text-decoration:none;border-left:3px solid #caa466}.row strong{font: bold 19px Georgia}.row small{display:block;margin-top:4px}.sold{color:#a13221}footer{background:#163f38;display:flex;justify-content:space-around}label{display:block;margin:12px 0}input,select,textarea{font:inherit;width:100%;padding:10px;border:1px solid #aaa;background:white}fieldset{margin:18px 0;border:1px solid #c8c9ba}#msg{white-space:pre-line}.custom{max-width:100%}
+dialog{width:min(90vw,370px);max-height:86svh;overflow:auto;border:0;border-radius:14px;background:#fffbef;color:#153a34;padding:22px}dialog::backdrop{background:#042d26aa}dialog h2{margin:0 0 14px}dialog a{display:block;padding:10px 12px;border-bottom:1px solid #d6d8ce;text-decoration:none;font-weight:600}dialog small{float:right;color:#526956}dialog button{margin-top:14px}.hot.picker-label{display:grid;place-items:center;background:#17473d;color:white;text-decoration:none;font-size:clamp(10px,2.6vw,15px);font-weight:600}
+.tour-player{position:absolute;left:4.1667%;top:17.2222%;width:91.6667%;aspect-ratio:16/9;border:0;padding:0;background:transparent;display:grid;place-items:center}
+.tour-player span{background:#c80000;color:white;font-size:22px;border-radius:12px;padding:5px 21px;box-shadow:0 2px 12px #0004}
+.youtube-link{display:grid;place-items:center;background:#17473d;color:white;font-weight:600;font-size:clamp(13px,3.5vw,18px);text-decoration:none}
+.dia{padding:20px 4%}.kicker{font-size:12px;letter-spacing:1.4px;font-weight:700;color:#815626}.headline,.spec,.caption,.actions{display:flex;align-items:center;justify-content:space-between;gap:6px}.headline h1{font-size:clamp(26px,7.2vw,40px)}.headline strong{font:700 clamp(20px,5vw,26px) Georgia;color:#86581c}.spec{margin:2px 0 15px;padding:12px 0;border-block:1px solid #decba9;text-align:center;font-weight:700;font-size:clamp(13px,3.5vw,17px)}.spec span{flex:1}.spec span+span{border-left:1px solid #decba9}.spec small{font-weight:400}.gallery{position:relative;background:#112e28}.gallery button{padding:0;display:block}.gallery #zoomPhoto,.gallery img{width:100%;height:min(47svh,470px);object-fit:contain;background:#112e28;display:block;cursor:zoom-in}#prevPic,#nextPic{position:absolute;top:46%;width:40px;height:46px;background:#092c26cc;font-size:30px}#nextPic{right:0}.caption{font-size:14px;margin:10px 0}.thumbs{display:flex;gap:6px;position:relative;overflow-x:auto}.thumbs button{padding:2px;background:transparent;border:2px solid transparent}.thumbs button[aria-pressed=true]{border-color:#936023}.thumbs img{width:56px;height:56px;display:block;object-fit:cover}.actions{margin-top:15px}.actions a{text-align:center;padding:13px 6px;font-weight:600;font-size:15px;flex:1}.actions a:first-child{flex:2.4}.dia p{line-height:1.55}.dia iframe,.dia video{display:block;aspect-ratio:9/16;width:min(100%,335px);border:none;background:#112e28;margin:15px auto}.direct{display:block;text-align:center;font-weight:650}#expanded{padding:8px;width:min(94vw,920px);max-height:95svh;text-align:center}#expanded img{width:100%;max-height:80svh;object-fit:contain}
+
+@font-face{font-family:"DM Sans";src:url(/villas/type/DMSans_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/villas/type/DMSans_700Bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Lora;src:url(/villas/type/Lora_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:Lora;src:url(/villas/type/Lora_700Bold.woff) format("woff");font-weight:700;font-display:swap}
+:root{--ink:#0e3932;--brass:#8b602a;--paper:#faf9f5;--space:clamp(.8rem,3.8vw,1.3rem);--gap:clamp(.66rem,3vw,1rem)}
+body:has(main.index-page){background:#eaece8}
+main.index-page{box-shadow:0 0 50px #163e3215}
+.index-page,.index-page button{font-family:"DM Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.index-page{background:var(--paper);color:var(--ink)}
+.index-page nav{background:#0e3832;padding:0 3px;justify-content:space-evenly}
+.index-page nav a,.index-page footer a{font-size:.875rem;padding:15px 3px;line-height:1.32}
+.index-page nav a{position:relative;font-weight:400;color:#f2f7f2}
+.index-page nav a[aria-current]{color:#f9d89e;font-weight:700}
+.index-page nav a[aria-current]::after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:#e9be7c;border-radius:3px 3px 0 0}
+.index-page :is(a,button){touch-action:manipulation}
+.index-page :is(a,button):focus-visible{outline:3px solid #be7821;outline-offset:2px}
+.index-page nav a:focus-visible,.index-page footer a:focus-visible{outline-offset:-4px;outline-color:#f9d89e}
+.villa-head{position:relative;isolation:isolate;padding:1.3rem var(--space) 1.05rem;background:linear-gradient(106deg,#fcfaf3 20%,#f5eddd);border-bottom:1px solid #e7e1d3;overflow:hidden}
+.villa-head img{width:39%;position:absolute;bottom:0;right:-1.4%;z-index:-1;pointer-events:none}
+.villa-head .identity{display:flex;align-items:center;gap:8px;color:var(--brass);font-size:.75rem;font-weight:700;letter-spacing:.155em;text-transform:uppercase}
+.villa-head .identity:before{content:'';width:19px;height:1.5px;background:#aa814a}
+.villa-head h1{font:400 clamp(1.68rem,7.75vw,2.56rem)/1.18 Lora,Georgia,serif;letter-spacing:-.038em;margin:6px 0 5px}
+.villa-head p{font-size:.9rem;line-height:1.45;color:#4b6159;margin:0}
+.index-body{padding:0 var(--space) 1.2rem}
+.stage-filter{display:flex;gap:3px;padding:3px;background:#ebede7;border-radius:12px;margin:1rem 0;align-items:stretch}
+.stage-filter button{flex:1 auto;display:flex;align-items:center;justify-content:center;gap:6px;min-height:2.5rem;padding:5px 6px;border:0;background:transparent;color:#41564f;font-weight:700;font-size:.875rem;letter-spacing:-.015em;border-radius:9px}
+.stage-filter button[aria-pressed=true]{background:#12493e;color:white;box-shadow:0 1px 3px #12352e23}
+.stage-filter svg{width:15px;height:15px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(var(--gap) + 3px) var(--gap)}
+.tiles .villa{display:flex;flex-direction:column;background:white;color:var(--ink);border-radius:15px;overflow:hidden;text-decoration:none;box-shadow:0 1px 2px #122f2110,0 4px 12px #122f2109,0 0 0 1px #10393412;scroll-margin-top:65px}
+.tiles .villa[hidden]{display:none}
+.cover{display:block;position:relative;isolation:isolate;background:#54615a;overflow:hidden;aspect-ratio:1.24}
+.cover>img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;z-index:-2}
+
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#061b19e8 0%,#061b19a3 14%,#07181400 39%);z-index:-1}
+.stage{background:#fafffcf2;color:#145242;position:absolute;top:9px;left:9px;display:inline-flex;align-items:center;font-size:.8rem;font-weight:700;line-height:1.25;letter-spacing:-.01em;padding:4px 9px;border-radius:6px;box-shadow:0 1px 5px #06191418}
+[data-stage="Finishing"] .stage{background:#fff7e6f7;color:#7c4d12}
+[data-stage="Proposed"] .stage{background:#f0f5fdf7;color:#294462}
+.price{position:absolute;bottom:8px;left:11px;right:6px;color:white;font-weight:700;font-size:clamp(.94rem,4.45vw,1.2rem);line-height:1.17;text-shadow:0 1px 2px #0216104d;letter-spacing:-.015em}
+.price.request{font-size:clamp(.875rem,3.8vw,1rem);line-height:1.42;letter-spacing:.005em}
+.price small{font-weight:400;font-size:.78rem}
+.villa-copy{display:flex;align-items:flex-start;flex-direction:column;padding:.72rem clamp(.6rem,2.92vw,1rem) .8rem;flex:1}
+.villa-copy h2{font:700 clamp(1rem,4.47vw,1.29rem)/1.2 Lora,Georgia,serif;letter-spacing:-.032em;margin:0 0 .48rem;text-wrap:balance}
+.villa-copy span{display:flex;align-items:center;gap:5px;color:#435c55;font-size:clamp(.8rem,3.53vw,.92rem);letter-spacing:-.018em;line-height:1.32}
+.villa-copy svg{flex-shrink:0;color:#9b6c34;width:15px;height:15px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7}
+.villa-copy .loc{margin-top:auto}
+.villa-copy .specs{margin-top:4px;color:#314e44}
+.villa-copy .specs b{display:flex;gap:5px;align-items:center;flex-wrap:wrap;font-weight:400}
+.villa-copy .specs i{width:3px;height:3px;border-radius:50%;background:#a5a99d}
+.index-note{margin:1.4rem 0 0;font-size:.875rem;line-height:1.5;color:#4c6159;padding-top:.92rem;border-top:1px solid #d9ddd5}
+.index-note small{display:block;font-size:.78rem;line-height:1.4;margin-top:.7rem;color:#786036}
+.index-page footer{background:#0e3832}
+@media(hover:hover){.villa:hover{outline:2px solid #a78857}.villa:hover .cover>img{transform:scale(1.045)}.stage-filter button[aria-pressed=false]:hover{background:#dce4db}}
+@media(prefers-reduced-motion:no-preference){.cover>img{transition:transform .26s ease}.villa:active{transform:scale(.982)}}
+@media(max-width:370px){
+ :root{--space:.69rem;--gap:.56rem}
+ .villa-head img{width:35%}
+ .stage-filter button{font-size:.84rem;padding:4px 2px;gap:4px}
+ .villa-copy{padding:.64rem .51rem .68rem}
+ .villa-copy span{gap:3px;font-size:.77rem}
+ .villa-copy .specs b{gap:4px}
+ .stage{top:7px;left:7px;padding:4px 7px}
+ .price{left:8px;bottom:6px}
+ .price small{font-size:.75rem}
+}
+@media(max-width:345px){
+ .stage-filter svg{display:none}
+ .villa-copy svg{width:13px}
+ .villa-copy span{font-size:.75rem}
+ .villa-head img{width:32%;right:-3%}
+ .villa-head h1{font-size:1.55rem}
+ .villa-head p{font-size:.83rem}
+ .price{font-size:.89rem;bottom:5px}
+ .price small{display:block}
+ .price.request{font-size:.82rem}
+}
+@media(max-width:19rem){
+ .tiles{grid-template-columns:1fr}
+ .stage-filter{display:grid;grid-template-columns:1fr 1fr}
+ .villa-head img{display:none}
+ .index-page nav,.index-page footer{flex-wrap:wrap}
+ .index-page nav a{padding-inline:6px}
+}
+.villa-copy .orientation{margin:-.3rem 0 .44rem;color:#6a6355;font-size:.8125rem}
+@media(min-width:460px){.villa-head img{width:34%}}
+
+/* Keep the original album colour and rule around the new overview price. */
+.overview-price{position:absolute;right:4%;top:0;width:40%;height:5.2%;display:flex;align-items:center;justify-content:center;background:#fdf9ed;color:#944224;font:700 clamp(.91rem,4.5vw,1.42rem)/1.12 Georgia,serif;pointer-events:none}
+/* The wordmark includes an opaque white field even when a mobile browser recolours the page. */
+.tiles .brand-heading{grid-column:1/-1;display:grid;place-items:center;color-scheme:only light;isolation:isolate;overflow:hidden;background:#fff;color:#000;margin:5px 0 0;padding:0;border:1px solid #dedfdc;border-radius:12px;line-height:0}
+.tiles .brand-heading[hidden]{display:none}
+.brand-heading img{display:block;width:100%;max-width:400px;height:auto;color-scheme:only light;background:#fff;mix-blend-mode:normal;filter:none;forced-color-adjust:none}
+.tiles .extra-villa{display:flex;flex-direction:column}
+.tiles .extra-villa .cover{background:#e4e8e2}
+.tiles .extra-villa .cover .illustration{object-fit:contain;object-position:center}
+.extra-villa .villa-copy span{display:block;overflow-wrap:anywhere}
+.extra-villa .villa-copy h2{overflow-wrap:anywhere}
+.extra-villa .villa-copy .custom-price{margin-top:auto;font-size:1rem;font-weight:700;padding-top:.5rem}
+
+</style><main><nav><a href="#0">Welcome</a><a href="#1">Villa index</a><a href="#17">Maps</a><a href="#16">Contact</a></nav><div id="content"></div><footer id="foot"></footer></main><dialog id="choose"><h2 id="chooseTitle"></h2><div id="choices"></div><button type="button" onclick="this.closest('dialog').close()">Close</button></dialog><script>
+const data={"phone":"917489003823","villas":[{"key":"villa-0","name":"Villa 2222","details":"807 sq ft · 3 BHK · East-facing","price":"₹84 lakh","sold":false,"group":"Omaxe City-1 · Ready villas","pages":[2,3]},{"key":"villa-1","name":"Mayakhedi Corner Villa","details":"1,500 sq ft · Furnished 3 BHK · Garden-facing","price":"Price on Request","sold":false,"group":"Omaxe City-1 · Ready villas","pages":[4,5]},{"key":"villa-2","name":"Pratham Villa Premium Elite","details":"4 BHK · Four attached bathrooms","price":"Price on Request","sold":false,"group":"Omaxe City-1 · Finishing stage","pages":[6,7]},{"key":"villa-3","name":"Garden Homes 2","details":"1,000 sq ft · 4 bedrooms · East- and garden-facing","price":"Price on Request","sold":false,"group":"Omaxe City-1 · Finishing stage","pages":[8,9]},{"key":"villa-4","name":"Rooftop Pool House","details":"1,000 sq ft plot concept · 3 bedrooms","price":"Price on Request","sold":false,"group":"Omaxe City-1 · Proposed plot + construction","pages":[10,11]},{"key":"villa-5","name":"Greenview Estate","details":"1,000 sq ft plot · 3 bedrooms","price":"₹90 lakh · Indicative","sold":false,"group":"Godrej Estates · Proposed plot + construction","pages":[12,13]},{"key":"villa-6","name":"Verdania Estate","details":"1,250 sq ft plot · 25 ft frontage","price":"₹1.40 crore onwards · Indicative","sold":false,"group":"Godrej Estates · Proposed plot + construction","pages":[14,15]},{"key":"dia-homes","name":"DIA Homes","details":"3 BHK · North-facing · 615 sq ft plot · 1,500 sq ft built-up","group":"Near Omaxe City-1 · Indore","price":"₹68 lakh","photo":"","sold":false}],"team":{"Arpit":"917489003823","Ankit":"917035470355","Narayan":"919770209896","Shubham":"917000081630","Bhavana":"919827040503","Shraddha":"919200038706","Pooja":"919827040803"},"rev":""}, pg=[[{"r":[4.166666666666667,93.7037037037037,91.66666666666667,5],"v":1,"label":"Explore the villa options > Open the villa index >"}],[{"r":[4.166666666666667,13.148148148148147,91.66666666666667,7.592592592592592],"v":2,"label":"2222 Shubhangan / East-facing 3 BHK 03 > Villa 2222 807 sq ft / 3 BHK / East-facing Price on Request"},{"r":[4.166666666666667,21.296296296296294,91.66666666666667,7.592592592592592],"v":4,"label":"BHK / Garden-facing 05 > Mayakhedi Corner Villa 1,500 sq ft / 3 BHK / Garden-facing Price on Request"},{"r":[4.166666666666667,33.7037037037037,91.66666666666667,7.592592592592592],"v":6,"label":"HK / Two balconies 07 > Pratham Villa Premium Elite 4 BHK / Four attached bathrooms Price on Request"},{"r":[4.166666666666667,41.85185185185185,91.66666666666667,7.592592592592592],"v":8,"label":"ing completion 09 > Garden Homes 2 1,000 sq ft / 4 bedrooms / East- & garden-facing Price on Request"},{"r":[4.166666666666667,54.25925925925925,91.66666666666667,7.592592592592592],"v":10,"label":" Private pool concept 11 > Rooftop Pool House 1,000 sq ft plot concept / 3 bedrooms Price on Request"},{"r":[4.166666666666667,66.85185185185185,91.66666666666667,7.592592592592592],"v":12,"label":"LOT + CONSTRUCTION Greenview Estate 13 > Greenview Estate 1,000 sq ft plot / 3 bedrooms Rs. 90 lakh*"},{"r":[4.166666666666667,75,91.66666666666667,7.592592592592592],"v":14,"label":"iya / 25 x 50 ft plot 15 > Verdania Estate 1,250 sq ft plot / 25 ft frontage Rs. 1.40 crore onwards*"},{"r":[4.166666666666667,88.51851851851852,91.66666666666667,5.555555555555555],"v":17,"label":"Open the Omaxe City-1 township map & directions Maps & site visit directions"}],[{"r":[4.166666666666667,84.16666666666666,55.20833333333333,5],"v":"https://youtube.com/shorts/bP88eVlOv1I?feature=share","label":"▶ Watch the 51-sec walkthrough"},{"r":[61.45833333333333,84.16666666666666,34.375,5],"v":3,"label":"View interiors →"},{"r":[3.888888888888889,92.59259259259258,43.61111111111111,5.37037037037037],"v":3,"label":"CALL 74890 03823 View villa details"},{"r":[48.888888888888886,92.59259259259258,47.22222222222222,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Villa%202222%20at%20Omaxe%20City-1%2C%20Indore.","label":"WHATSAPP · SITE VISIT 74890 03823 Enquire on WhatsApp"}],[{"r":[3.888888888888889,92.59259259259258,43.61111111111111,5.37037037037037],"v":2,"label":"CALL 74890 03823 Villa overview"},{"r":[48.888888888888886,92.59259259259258,47.22222222222222,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Villa%202222%20at%20Omaxe%20City-1%2C%20Indore.","label":"WHATSAPP · SITE VISIT 74890 03823 Enquire on WhatsApp"}],[{"r":[4.166666666666667,85.13888888888889,91.66666666666667,4.444444444444444],"v":5,"label":"Explore the interiors & furnishings →"},{"r":[3.888888888888889,92.59259259259258,43.61111111111111,5.37037037037037],"v":5,"label":"CALL 74890 03823 View villa details"},{"r":[48.888888888888886,92.59259259259258,47.22222222222222,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Mayakhedi%20Corner%20Villa%20at%20Omaxe%20City-1%2C%20Indore.","label":"WHATSAPP · SITE VISIT 74890 03823 Enquire on WhatsApp"}],[{"r":[3.888888888888889,92.59259259259258,43.61111111111111,5.37037037037037],"v":4,"label":"CALL 74890 03823 Villa overview"},{"r":[48.888888888888886,92.59259259259258,47.22222222222222,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Mayakhedi%20Corner%20Villa%20at%20Omaxe%20City-1%2C%20Indore.","label":"WHATSAPP · SITE VISIT 74890 03823 Enquire on WhatsApp"}],[{"r":[4.166666666666667,80.74074074074073,91.66666666666667,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Pratham%20Villa%20Premium%20Elite%20at%20Omaxe%20City-1%2C%20Indore.","label":"Request walkthrough, current price & site visit"},{"r":[3.888888888888889,92.59259259259258,43.61111111111111,5.37037037037037],"v":7,"label":"All five options Maps View villa details"},{"r":[48.888888888888886,92.59259259259258,47.22222222222222,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Pratham%20Villa%20Premium%20Elite%20at%20Omaxe%20City-1%2C%20Indore.","label":", directions & contacts Enquire on WhatsApp"}],[{"r":[3.888888888888889,92.59259259259258,43.61111111111111,5.37037037037037],"v":6,"label":"Pratham overview"},{"r":[48.888888888888886,92.59259259259258,47.22222222222222,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Pratham%20Villa%20Premium%20Elite%20at%20Omaxe%20City-1%2C%20Indore.","label":"Enquire on WhatsApp"}],[{"r":[4.166666666666667,80.74074074074073,91.66666666666667,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Garden%20Homes%202%20Villa%20at%20Omaxe%20City-1%2C%20Indore.","label":"Request walkthrough, current price & site visit"},{"r":[3.888888888888889,92.59259259259258,43.61111111111111,5.37037037037037],"v":9,"label":"All five options Maps View villa details"},{"r":[48.888888888888886,92.59259259259258,47.22222222222222,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Garden%20Homes%202%20Villa%20at%20Omaxe%20City-1%2C%20Indore.","label":", directions & contacts Enquire on WhatsApp"}],[{"r":[3.888888888888889,92.59259259259258,43.61111111111111,5.37037037037037],"v":8,"label":"Garden Homes overview"},{"r":[48.888888888888886,92.59259259259258,47.22222222222222,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Garden%20Homes%202%20Villa%20at%20Omaxe%20City-1%2C%20Indore.","label":"Enquire on WhatsApp"}],[{"r":[3.888888888888889,92.59259259259258,43.61111111111111,5.37037037037037],"v":11,"label":"Explore the design"},{"r":[48.888888888888886,92.59259259259258,47.22222222222222,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20Rooftop%20Pool%20House%20at%20Omaxe%20City-1%2C%20Indore.","label":"Enquire on WhatsApp"}],[{"r":[4.166666666666667,83.7037037037037,91.66666666666667,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20the%20proposed%20rooftop%20pool%20house%20floor%20plan%20at%20Omaxe%20City-1%2C%20Indore.","label":"Ask the team to share the proposed floor plan"},{"r":[4.166666666666667,92.59259259259258,91.66666666666667,5.37037037037037],"v":1,"label":"Back to villa index"}],[{"r":[4.166666666666667,90.55555555555554,45.55555555555556,5.925925925925926],"v":"https://www.youtube.com/watch?v=Qmy3-F2ytn4","label":"Specifications Watch Greenview Villa"},{"r":[51.11111111111111,90.55555555555554,44.72222222222222,5.925925925925926],"v":13,"label":"Greenview Explore the estate >"}],[{"r":[4.166666666666667,82.96296296296296,91.66666666666667,5.37037037037037],"v":"https://www.youtube.com/watch?v=uBNlIUEvJyg","label":"₹90 Lakh ₹1.40 Cr * Watch the Greenview private pool villa concept"},{"r":[4.166666666666667,90.55555555555554,91.66666666666667,5.925925925925926],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Please%20share%20the%20proposed%20floor%20plan%20and%20estimate%20for%20Godrej%20Greenview%20Estate.","label":"Specifications Greenview Request the proposed floor plan & estimate"}],[{"r":[4.166666666666667,90.55555555555554,45.55555555555556,5.925925925925926],"v":"https://www.youtube.com/watch?v=Wog06TiK_GI","label":"Specifications Watch Verdania Villa"},{"r":[51.11111111111111,90.55555555555554,44.72222222222222,5.925925925925926],"v":15,"label":"Greenview Explore the estate >"}],[{"r":[4.166666666666667,82.96296296296296,91.66666666666667,5.37037037037037],"v":"https://www.youtube.com/watch?v=_xtazJDNxiU","label":"₹90 Lakh ₹1.40 Cr * Watch the route to Verdania Estate"},{"r":[4.166666666666667,90.55555555555554,91.66666666666667,5.925925925925926],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Please%20share%20the%20proposed%20floor%20plan%20and%20estimate%20for%20Godrej%20Verdania%20Estate.","label":"Specifications Greenview Request the proposed floor plan & estimate"}],[{"r":[4.166666666666667,44.02777777777777,91.66666666666667,5.833333333333333],"v":"https://youtube.com/shorts/bP88eVlOv1I?feature=share","label":"▶ Villa 2222 video walkthrough 51 SEC"},{"r":[4.166666666666667,78.05555555555556,44.583333333333336,4.861111111111111],"v":"https://www.youtube.com/@ashishbarjatya2983","label":"YouTube ↗"},{"r":[51.25,78.05555555555556,44.583333333333336,4.861111111111111],"v":"https://www.instagram.com/ashish.barjatya_associates/","label":"Instagram ↗"},{"r":[4.166666666666667,83.88888888888889,44.583333333333336,4.861111111111111],"v":"https://whatsapp.com/channel/0029Vb9SvQ68kyyL7VC2pw3V","label":"WhatsApp Channel ↗"},{"r":[51.25,83.88888888888889,44.583333333333336,4.861111111111111],"v":"https://ashishbarjatyaassociates.com/","label":"Website ↗"},{"r":[4.444444444444445,92.59259259259258,43.05555555555556,5.37037037037037],"v":"tel:+917489003823","label":"CALL 74890 03823 Call Arpit"},{"r":[49.166666666666664,92.59259259259258,46.388888888888886,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20a%20site%20visit%20at%20Omaxe%20City-1%2C%20Indore.","label":"WHATSAPP · SITE VISIT 74890 03823 WhatsApp Arpit"},{"r":[4.166666666666667,60.18518518518518,44.583333333333336,6.851851851851851],"v":"https://www.youtube.com/playlist?list=PLJZCvu0JxfpE","label":"Omaxe Indore"},{"r":[51.25,60.18518518518518,44.583333333333336,6.851851851851851],"v":"https://www.youtube.com/playlist?list=PLMO4ZmNn8lU0","label":"Construction & Home Building"}],[{"r":[4.166666666666667,29.629629629629626,91.66666666666667,5.37037037037037],"v":"https://omaxe-city-1-indore-map.gentlebeech15.chatgpt.site/","label":"Open township map"},{"r":[4.166666666666667,50.925925925925924,91.66666666666667,5.37037037037037],"v":"https://maps.app.goo.gl/zLcRzxifJN29K4rz5","label":"Get directions on Google Maps"},{"r":[4.166666666666667,72.03703703703704,91.66666666666667,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20a%20villa%20viewing%20at%20Omaxe%20City-1%2C%20Indore.","label":"WhatsApp Arpit"},{"r":[4.444444444444445,92.59259259259258,43.05555555555556,5.37037037037037],"v":"tel:+917489003823","label":"All five options M Call Arpit"},{"r":[49.166666666666664,92.59259259259258,46.388888888888886,5.37037037037037],"v":"https://wa.me/917489003823?text=I%20viewed%20The%20Indore%20Villa%20Album.%20Hello%20Arpit%2C%20please%20share%20details%20for%20a%20site%20visit%20at%20Omaxe%20City-1%2C%20Indore.","label":"Meet the team WhatsApp Arpit"}]], root=document.querySelector('#content'), foot=document.querySelector('#foot');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function url(v){if(typeof v==='number')return '#'+v;if(v.startsWith('tel:'))return 'tel:+'+data.phone;if(v.startsWith('https://wa.me/'))return v.replace(/wa.me\/\d+/,'wa.me/'+data.phone);return v}
+const dia=data.villas.find(x=>x.key==='dia-homes');
+const readyGroup=data.villas.find(v=>v.key==='villa-0').group;
+const displayList=data.villas.filter(v=>v!==dia);
+displayList.splice(displayList.findIndex(v=>v.key==='villa-1')+1,0,{...dia,group:readyGroup,details:'Near Omaxe City-1 · '+dia.details});
+const shots=['Front elevation','Entrance and staircase','Kitchen and utility area','Bedroom doorway','Upstairs landing','Bedroom with balcony','Bedroom with wide window','Bathroom','Front gates','Balcony and exterior'];
+const tourId='XIg0Fg-SV4s';
+function diaPage(){
+ root.innerHTML=`<section class="dia"><div class="kicker">NEAR OMAXE CITY-1 &nbsp; / &nbsp; INDORE</div>
+ <div class="headline"><h1>DIA Homes</h1><strong>${dia.sold?'SOLD':'₹68 lakh'}</strong></div>
+ <div class="spec"><span>3 BHK<br><small>North-facing</small></span><span>615 sq ft<br><small>Plot area</small></span><span>1,500 sq ft<br><small>Built-up area</small></span></div>
+ <div class="gallery"><button aria-label="Enlarge photograph" id="zoomPhoto"><img id="diaImage" alt="Front elevation" src="/villas/art/20.webp"></button><button id="prevPic" aria-label="Previous photograph">‹</button><button id="nextPic" aria-label="Next photograph">›</button></div>
+ <div class="caption"><span id="room"></span><span id="num"></span></div>
+ <div class="thumbs">${shots.map((s,i)=>'<button aria-label="'+s+'" data-img="'+i+'"><img src="/villas/art/'+(20+i)+'.webp" alt=""></button>').join('')}</div>
+ ${dia.sold?'':`<div class="actions"><a class="button" href="https://wa.me/${data.phone}?text=${encodeURIComponent('I am interested in the ₹68 lakh DIA Homes 3 BHK near Omaxe City-1. Please confirm availability and arrange a site visit.')}">WhatsApp for a visit</a><a class="button" href="tel:+${data.phone}">Call</a></div>`}
+ <p>One bedroom is on the ground floor, close to the living area and kitchen. Upstairs, there are two more bedrooms, one with balcony access.</p>
+ <h2>Walk through the villa</h2>
+ <iframe title="DIA Homes video tour" loading="lazy" allowfullscreen src="https://www.youtube.com/embed/${tourId}?playsinline=1&rel=0"></iframe><a class="direct" target="_blank" rel="noopener" href="https://youtu.be/${tourId}">Open tour on YouTube ↗</a>
+ <p><small>Confirm availability and final terms with an advisor.</small></p>
+ <dialog id="expanded"><img alt=""><button>Close</button></dialog></section>`;
+ let pos=0;const $=s=>root.querySelector(s),thumbs=[...root.querySelectorAll('[data-img]')],modal=$('#expanded');
+ function show(i){pos=(i+shots.length)%shots.length;$('#diaImage').src='/villas/art/'+(20+pos)+'.webp';$('#diaImage').alt=$('#room').textContent=shots[pos];$('#num').textContent=(pos+1)+' / '+shots.length;thumbs.forEach((x,j)=>x.setAttribute('aria-pressed',pos===j));$('.thumbs').scrollLeft=thumbs[pos].offsetLeft-$('.thumbs').clientWidth/2+30}
+ thumbs.forEach((b,i)=>b.onclick=()=>show(i));$('#prevPic').onclick=()=>show(pos-1);$('#nextPic').onclick=()=>show(pos+1);
+ $('#zoomPhoto').onclick=()=>{modal.querySelector('img').src=$('#diaImage').src;modal.querySelector('img').alt=shots[pos];modal.showModal()};modal.onclick=()=>modal.close();
+ let start;$('.gallery').ontouchstart=e=>start=e.touches[0].clientX;$('.gallery').ontouchend=e=>{const diff=e.changedTouches[0].clientX-start;if(Math.abs(diff)>50)show(pos+(diff<0?1:-1))};show(0)
+}
+
+const villaMeta={
+ 'villa-0':[2,'Ready','Omaxe City-1','3 BHK','807 sq ft','Villa 2222 entrance and elevation'],
+ 'villa-1':[4,'Ready','Omaxe City-1','3 BHK','1,500 sq ft','Mayakhedi Corner Villa entrance and balcony'],
+ 'dia-homes':[20,'Ready','Near Omaxe City-1','3 BHK','615 sq ft','DIA Homes front elevation'],
+ 'villa-2':[6,'Finishing','Omaxe City-1','4 BHK','4 baths','Pratham Villa entrance'],
+ 'villa-3':[8,'Finishing','Omaxe City-1','4 BHK','1,000 sq ft','Garden Homes 2 planned elevation'],
+ 'villa-4':[10,'Proposed','Omaxe City-1','3 BHK','1,000 sq ft','Rooftop swimming pool concept'],
+ 'villa-5':[12,'Proposed','Godrej Estates','3 BHK','1,000 sq ft','Greenview Estate concept'],
+ 'villa-6':[14,'Proposed','Godrej Estates','25 × 50 ft','1,250 sq ft','Verdania Estate concept']
+};
+const gridMark='<svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg>';
+const pin='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="2.65"/></svg>';
+const bed='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 20v-6q0-2 2-2h16q2 0 2 2v6M2 17h20M4 12V6q0-2 2-2h12q2 0 2 2v6M6 12V9q0-1 1-1h4q1 0 1 1v3M12 9q0-1 1-1h4q1 0 1 1v3"/></svg>';
+const plot='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v16H4Z M8 4v4 M12 4v3 M16 4v4 M4 9h3 M4 13h4 M4 17h3"/></svg>';
+let chosenStage='All', lastPosition=0, lastCard='';
+function customTile(v){
+ const kind=/proposed/i.test(v.group)?'Proposed':/finishing/i.test(v.group)?'Finishing':/ready/i.test(v.group)?'Ready':'Other';
+ const img=v.photo?'<img alt="" src="'+esc(v.photo)+'">':'<img class="illustration" alt="" src="/villas/villa.svg">';
+ return '<a class="villa extra-villa" data-stage="'+kind+'" href="#'+esc(v.key)+'"><div class="cover">'+img+'</div><div class="villa-copy"><h2>'+esc(v.name)+'</h2><span>'+esc(v.group)+'</span><span class="specs">'+esc(v.details)+'</span><span class="custom-price">'+(v.sold?'Sold':esc(v.price))+'</span></div></a>';
+}
+function villaTile(v){
+ if(!Object.hasOwn(villaMeta,v.key))return customTile(v);
+ const [src,stage,place,config,area,alt]=villaMeta[v.key];
+ const price=v.sold?'Sold':v.key==='villa-6'?'₹1.40 cr <small>onwards*</small>':v.key==='villa-5'?'₹90 lakh*':/request/i.test(v.price)?'Price on request':esc(v.price);
+ const priceLabel=v.sold?'Sold':esc(v.price);
+ return `<a class="villa" href="#${v.pages?.[0]??v.key}" data-stage="${stage}" aria-label="${esc(v.name)}, ${stage}, ${place}, ${config}, ${area}, ${priceLabel}">
+ <div class="cover">
+  <img src="/villas/covers/${src}.webp" alt="${alt}" width="400" height="333" decoding="async">
+  <span class="stage">${stage}</span><span class="price${price==='Price on request'?' request':''}">${price}</span>
+ </div>
+ <div class="villa-copy"><h2>${esc(v.name)}</h2>${src===2||src===20||src===8 ? '<span class="orientation">'+(src===2?"East-facing":src===8?"Garden-facing":"North-facing")+"</span>" : ""}<span class="loc">${pin}${place}</span>
+ <span class="specs">${src===14?plot:bed}<b>${src===14 ? area+" plot" : config+"<i></i>"+area}</b></span></div></a>`;
+}
+function villaIndex(){
+ const isGodrej=v=>v.key==='villa-5'||v.key==='villa-6';
+ const heading='<h2 class="brand-heading"><img width="1160" height="280" src="/villas/godrej-properties-white-v2.png" alt="Godrej Properties"></h2>';
+ const grid=displayList.map((v,i)=>(isGodrej(v)&&!isGodrej(displayList[i-1]||{})?heading:'')+villaTile(v)).join('');
+ root.innerHTML=`<header class="villa-head"><img alt="" src="/villas/villa.svg">
+ <span class="identity">Indore Villa Album</span><h1>Compare ${displayList.length} villas</h1>
+ <p>Tap a villa to see its details.</p></header>
+ <div class="index-body"><div class="stage-filter" role="group" aria-label="Construction stage">
+ ${['All','Ready','Finishing','Proposed'].map(it=>`<button type="button" aria-pressed="${chosenStage===it}" data-filter="${it}">${it==='All'?gridMark+'All':it}</button>`).join('')}</div>
+ <div class="tiles">${grid}</div>
+ <p class="index-note"><span id="estimated">Proposed villas combine a plot with a construction plan.<br>* Godrej Estates prices are indicative. </span>Confirm availability and final terms before booking.<small>Ashish Barjatya Associates · MP RERA Agent A-IND-17-007</small></p></div>`;
+ const filters=root.querySelectorAll('[data-filter]'), tiles=root.querySelectorAll('.villa');
+ function applyFilter(){
+  filters.forEach(el=>el.setAttribute('aria-pressed',el.dataset.filter===chosenStage));
+  tiles.forEach(el=>el.hidden=chosenStage!=='All'&&el.dataset.stage!==chosenStage);
+  root.querySelectorAll('.brand-heading').forEach(el=>el.hidden=!['All','Proposed'].includes(chosenStage));
+  root.querySelector('#estimated').hidden=!['All','Proposed'].includes(chosenStage);
+ }
+ filters.forEach(b=>b.onclick=()=>{chosenStage=b.dataset.filter;lastPosition=0;lastCard='';applyFilter()});
+ applyFilter();
+}
+
+function view(){let id=decodeURIComponent(location.hash.slice(1)||'0'),n=Number(id),v=data.villas.find(x=>x.key===id||x.pages?.includes(n));foot.innerHTML='';
+if(id==='dia-homes'){diaPage()}else if(id==='1'){villaIndex()}
+else if(v&&!v.pages){root.innerHTML='<section><h3>'+esc(v.group)+'</h3><h1>'+esc(v.name)+'</h1>'+(v.photo?'<img class="custom" src="'+esc(v.photo)+'">':'')+'<p>'+esc(v.details)+'</p><p>'+esc(v.price)+'</p>'+(v.sold?'<b class="sold">Sold</b>':'<a class="button" href="https://wa.me/'+data.phone+'?text='+encodeURIComponent('I viewed The Indore Villa Album. Please share details for '+v.name)+'">Enquire on WhatsApp</a>')+'</section>'}
+else if(Number.isInteger(n)&&pg[n]){let hotspots=pg[n].map(l=>{let [x,y,w,h]=l.r;return '<a class="hot" aria-label="'+esc(l.label||'Open album link')+'" href="'+esc(url(l.v))+'" style="left:'+x+'%;top:'+y+'%;width:'+w+'%;height:'+h+'%"></a>'}).join('');root.innerHTML='<article><img src="/villas/art/'+n+'.webp" alt="'+esc(v?.name||['Album cover','Villa index'][n]||'Album information')+'">'+hotspots+(n===2 && !v?.sold?'<span class="overview-price">'+esc(v.price)+'</span>':'')+(v?.sold?'<span class="badge">SOLD</span>':'')+(n===17?'<div class="overlay" style="left:3%;top:66.7%;font-size:clamp(12px,3.2vw,18px);padding:2px">Choose a sales advisor</div>':'')+(n===0&&data.villas.length!==7?'<div class="overlay" style="left:5%;width:90%;top:85.5%;height:7.9%;display:grid;place-content:center;font:clamp(14px,3.6vw,21px) Georgia">'+data.villas.length+' villa options in Indore</div>':'')+'</article>'}else{location.hash='1';return}
+let order=[0,1,...displayList.flatMap(x=>x.pages??[x.key]),16,17].map(String),k=order.indexOf(id);foot.innerHTML=(k>0?'<a href="#'+order[k-1]+'">Previous</a>':'')+'<a href="#1">Villa index</a>'+(k<order.length-1?'<a href="#'+order[k+1]+'">Next</a>':'');
+ const home=id==='1', navIndex=document.querySelector('nav a[href="#1"]');
+ document.querySelector('main').classList.toggle('index-page',home);
+ if(home)navIndex.setAttribute('aria-current','page');else navIndex.removeAttribute('aria-current');
+ window.scrollTo(0,home?lastPosition:0);
+ if(home&&lastCard){
+  const previous=[...root.querySelectorAll('.villa')].find(a=>a.hash===lastCard);
+  if(previous&&!previous.hidden)previous.focus({preventScroll:true});
+ }
+}
+const dialog=document.querySelector('#choose');
+function wireAdvisorButtons(){
+ for(const a of root.querySelectorAll('a[href^="https://wa.me/"],a[href^="tel:"]')){
+  const call=a.protocol==='tel:',url=new URL(a.href),name=data.villas.find(v=>v.key===location.hash.slice(1)||v.pages?.includes(Number(location.hash.slice(1))))?.name;
+  const message=(url.searchParams.get('text')||'I viewed The Indore Villa Album. Please share site visit timings.').replace(/Hello Arpit,?\s*/gi,'');
+  a.href=call?'#choose-call':'#choose-whatsapp';
+  if(/Arpit/i.test(a.ariaLabel||'')){a.classList.add('picker-label');a.textContent=call?'Call an advisor':'WhatsApp an advisor'}
+  a.setAttribute('aria-label',call?'Call · Choose advisor':'WhatsApp enquiry · Choose advisor');
+  a.onclick=e=>{e.preventDefault();document.querySelector('#chooseTitle').textContent=call?'Who would you like to call?':'Choose your WhatsApp advisor';const list=document.querySelector('#choices');list.replaceChildren();
+    for(const [advisor,num] of Object.entries(data.team)){let item=document.createElement('a');item.textContent=advisor;let number=document.createElement('small');number.textContent=num.slice(2);item.append(number);
+    item.href=call?'tel:+'+num:'https://wa.me/'+num+'?text='+encodeURIComponent('Hello '+advisor+', '+message+(name&&!message.includes(name)?' Villa: '+name+'.':''));item.onclick=()=>dialog.close();list.append(item)}
+    dialog.showModal()};
+ }
+}
+const tours = {6:'ag8yRV2rFSY',8:'OjDZWEJ9YBQ'};
+function installTour(){
+  const page = Number(location.hash.slice(1));
+  const video = tours[page];
+  const article = root.querySelector('article');
+  if (!video || !article) return;
+  const title = article.querySelector('img').alt + ' walkthrough';
+  const play = document.createElement('button');
+  play.className = 'tour-player';
+  play.setAttribute('aria-label', 'Play ' + title);
+  play.innerHTML = '<span aria-hidden="true">▶</span>';
+  play.onclick = () => {
+    const player = document.createElement('iframe');
+    player.className = 'tour-player';
+    player.title = title;
+    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen = true;
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    player.src = 'https://www.youtube.com/embed/' + video + '?autoplay=1&playsinline=1&rel=0';
+    play.replaceWith(player);
+  };
+  article.append(play);
+  const direct = article.querySelector('a[aria-label^="Request walkthrough"]');
+  if (direct) {
+    direct.href = 'https://youtu.be/' + video;
+    direct.target = '_blank';
+    direct.rel = 'noopener';
+    direct.classList.add('youtube-link');
+    direct.textContent = 'Open tour on YouTube';
+    direct.setAttribute('aria-label','Open ' + title + ' on YouTube');
+  }
+}
+function renderAlbum(){if(dialog.open)dialog.close();view();installTour();wireAdvisorButtons()}
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+document.querySelector('main').addEventListener('click',e=>{
+ const link=e.target.closest('a');
+ if(!link||location.hash!=='#1')return;
+ if(link.hash==='#1'){lastPosition=0;lastCard='';window.scrollTo(0,0);return}
+ lastPosition=window.scrollY;
+ lastCard=link.classList.contains('villa')?link.hash:'';
+});
+window.addEventListener('hashchange',renderAlbum);renderAlbum()
+</script></html>

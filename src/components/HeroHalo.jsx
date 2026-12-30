@@ -9,11 +9,11 @@ const LINKS = [
   ['Projects', '#projects'],
   ['Location', '#location'],
   ['About us', '#founders'],
-  ['Villas', 'https://indore-villa-album.gentlebeech15.chatgpt.site'],
+  ['Villas', '/villas/'],
   ['Contact', '#contact'],
 ]
 
-const ext = (h) => (h.startsWith('#') ? {} : { target: '_blank', rel: 'noopener' })
+const ext = (h) => (/^[#/]/.test(h) ? {} : { target: '_blank', rel: 'noopener' })
 
 // Design-space size of the desktop stage (seal + connectors + partner cards + caption), shown on the right of the hero. It is scaled to fit its column.
 const DESKTOP = { w: 600, h: 490 }

@@ -17,7 +17,6 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Fab from './components/Fab'
 import EstatePage from './components/EstatePage'
-import VillasPage from './components/VillasPage'
 
 const estateForPath = (path) => {
   const m = path.match(/^\/projects\/([^/]+)\/?$/)
@@ -30,20 +29,18 @@ export default function App() {
   useEffect(() => subscribeRoute(setPath), [])
 
   const estate = estateForPath(path)
-  const villas = /^\/villas\/?$/.test(path)
 
   // after returning home, honour a pending scroll from a sub-page link
   useEffect(() => {
-    if (estate || villas) return
+    if (estate) return
     const p = takePendingScroll()
     if (p) requestAnimationFrame(() => {
       const el = document.querySelector(p.id)
       if (el) { const l = getLenis(); l ? l.scrollTo(el, { offset: p.offset || 0 }) : el.scrollIntoView() }
     })
-  }, [path, estate, villas])
+  }, [path, estate])
 
   if (estate) return <EstatePage estate={estate} />
-  if (villas) return <VillasPage />
 
   return (
     <>

@@ -8,10 +8,10 @@ const LINKS = [
   ['Projects', '#projects'],
   ['Location', '#location'],
   ['About us', '#founders'],
-  ['Villas', 'https://indore-villa-album.gentlebeech15.chatgpt.site'],
+  ['Villas', '/villas/'],
   ['Contact', '#contact'],
 ]
-const ext = (h) => (h.startsWith('#') ? {} : { target: '_blank', rel: 'noopener' })
+const ext = (h) => (/^[#/]/.test(h) ? {} : { target: '_blank', rel: 'noopener' })
 const EASE = [0.76, 0, 0.24, 1]
 
 export default function Nav() {
