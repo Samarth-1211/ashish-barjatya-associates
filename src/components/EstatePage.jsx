@@ -101,6 +101,17 @@ export default function EstatePage({ estate: s }) {
         </section>
       )}
 
+      {/* Buying guide */}
+      {s.guide && (
+        <section className="sec">
+          <div className="wrap">
+            <div className="sec-head"><span className="label">{s.guide.label}</span><h2>{s.guide.title}</h2></div>
+            <div className="est-amen">{s.guide.items.map(([h, d]) => <div className="est-amen-card" key={h}><h3>{h}</h3><p>{d}</p></div>)}</div>
+            {s.guide.note && <p className="est-note">{s.guide.note}</p>}
+          </div>
+        </section>
+      )}
+
       {/* Plot sizes table */}
       {s.plotTable && (
         <section className="sec">
