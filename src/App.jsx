@@ -19,7 +19,6 @@ import Fab from './components/Fab'
 import EstatePage from './components/EstatePage'
 
 const estateForPath = (path) => {
-  if (/^\/ujjain\/?$/i.test(path)) return estateBySlug('omaxe-ujjain') // short link: /ujjain
   const m = path.match(/^\/projects\/([^/]+)\/?$/)
   return m ? estateBySlug(m[1]) : null
 }

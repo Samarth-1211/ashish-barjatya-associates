@@ -468,22 +468,3 @@ h3{font-size:22px;line-height:1.25}
 .feat-body p{color:var(--body);max-width:48ch}
 .feat-body .btn{align-self:flex-start;margin-top:6px}
 .feat-body .btn:hover{transform:translateY(-2px)}
-
-/* Ujjain page: section menu, banner, RERA record */
-.est-menu{position:sticky;top:46px;z-index:890;background:#fff;border-bottom:1px solid var(--border)}
-.est-menu .wrap{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none}
-.est-menu a{flex:none;padding:14px 0;font-family:var(--head);font-size:14px;font-weight:600;color:var(--body)}
-.est-menu a:hover{color:var(--blue)}
-.estate [id]{scroll-margin-top:24px}
-@media(min-width:760px){.est-menu{top:65px}}
-.ghat{position:relative;height:clamp(230px,30vw,400px);overflow:hidden;background:var(--navy)}
-.ghat svg{position:absolute;inset:0;width:100%;height:100%}
-.ghat-copy{position:relative;padding-top:clamp(28px,5vw,72px);color:#fff}
-.ghat-copy p{font-family:var(--head);font-weight:600;font-size:clamp(28px,4.4vw,52px);line-height:1.12;letter-spacing:-.03em;max-width:11em;color:#fff}
-.ghat-copy span{display:block;margin-top:10px;font-size:17px;color:#F3E3B5}
-.est-rera{display:grid;gap:16px;margin:0}
-.est-rera div{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:20px 24px}
-.est-rera dt{font-size:13px;color:var(--muted)}
-.est-rera dd{margin:6px 0 0;font-family:var(--head);font-weight:600;color:var(--navy);overflow-wrap:anywhere}
-@media(min-width:760px){.est-rera{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:759px){.ghat{height:330px;background:#0B1F5C}.ghat svg{top:auto;bottom:0;height:200px}}

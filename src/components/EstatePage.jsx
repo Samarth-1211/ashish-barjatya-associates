@@ -5,7 +5,6 @@ import { navigate } from '../nav'
 import { PhoneIcon, WaIcon, PinIcon, ArrowIcon } from './Icons'
 import VideoEmbed from './VideoEmbed'
 import Footer from './Footer'
-import GhatBanner from './GhatBanner'
 
 const short = (name) => name.replace(/^(Godrej|Omaxe)\s/, '')
 const toProjects = (e) => { e.preventDefault(); navigate('/'); setTimeout(() => document.querySelector('#projects')?.scrollIntoView(), 60) }
@@ -33,15 +32,8 @@ export default function EstatePage({ estate: s }) {
         </div>
       </header>
 
-      {s.menu && (
-        <nav className="est-menu" aria-label={`${s.name} sections`}>
-          <div className="wrap">{s.menu.map(([t, id]) => <a key={id} href={`#${id}`} onClick={(e) => { e.preventDefault(); document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }) }}>{t}</a>)}</div>
-        </nav>
-      )}
-      {s.banner && <GhatBanner {...s.banner} />}
-
       {/* Hero */}
-      <section className="est-hero" id="overview">
+      <section className="est-hero">
         <div className="wrap est-hero-in">
           <div className="est-hero-copy">
             <span className="est-badge">{s.status}</span>
@@ -105,29 +97,6 @@ export default function EstatePage({ estate: s }) {
               </div>
             )}
             {s.note && <p className="est-note">{s.note}</p>}
-          </div>
-        </section>
-      )}
-
-      {/* Buying guide */}
-      {s.guide && (
-        <section className="sec" id="buying">
-          <div className="wrap">
-            <div className="sec-head"><span className="label">{s.guide.label}</span><h2>{s.guide.title}</h2></div>
-            <div className="est-amen">{s.guide.items.map(([h, d]) => <div className="est-amen-card" key={h}><h3>{h}</h3><p>{d}</p></div>)}</div>
-            {s.guide.note && <p className="est-note">{s.guide.note}</p>}
-          </div>
-        </section>
-      )}
-
-      {/* RERA record */}
-      {s.reraRecord && (
-        <section className="sec tint" id="rera">
-          <div className="wrap">
-            <div className="sec-head"><span className="label">RERA</span><h2>Check the registration yourself</h2>
-              <p className="lede">Search this number on the MP RERA website to read the filed documents.</p></div>
-            <dl className="est-rera">{s.reraRecord.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
-            <div className="est-cta" style={{ marginTop: 24 }}><a className="btn btn-primary" href={RERA_URL} target="_blank" rel="noopener">Open MP RERA <span className="btn-arrow"><ArrowIcon /></span></a></div>
           </div>
         </section>
       )}
@@ -259,7 +228,7 @@ export default function EstatePage({ estate: s }) {
       )}
 
       {/* Location */}
-      <section className={s.reraRecord ? 'sec' : 'sec tint'} id="location">
+      <section className="sec tint">
         <div className="wrap">
           <div className="sec-head"><span className="label">Location & connectivity</span><h2>Where {short(s.name)} sits</h2>
             <p className="lede">{s.location}.{s.drives ? ' Approximate drive times below are from the estate.' : (s.map ? '' : ' Detailed location map coming soon — ask us for the exact site location.')}</p></div>
@@ -284,7 +253,7 @@ export default function EstatePage({ estate: s }) {
       </section>
 
       {/* CTA */}
-      <section className="est-cta-band" id="contact">
+      <section className="est-cta-band">
         <div className="wrap">
           <h2>Ready to see {short(s.name)}?</h2>
           <p>Share your budget and plot size — we’ll shortlist two options worth visiting.{s.siteOffice ? ` Site office: ${s.siteOffice}.` : ''}</p>
